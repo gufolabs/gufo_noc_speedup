@@ -12,6 +12,8 @@ To see unreleased changes, please see the [CHANGELOG on the main branch guide](h
 
 ## [Unreleased]
 
+## 0.2.0 - 2026-12-11
+
 ### Added
 
 * Python 3.15 support
